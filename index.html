@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautam Kumar Jha | Daily Market Updates</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #090b0d;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Main Card Styling with Golden Border & Subtle Ambient Glow */
+        .trading-card {
+            background-color: #16191f;
+            border: 1px solid rgba(234, 179, 8, 0.45);
+            border-radius: 28px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(234, 179, 8, 0.08);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .trading-card:hover {
+            border-color: rgba(234, 179, 8, 0.7);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8), 0 0 50px rgba(234, 179, 8, 0.14);
+        }
+
+        /* Glowing Avatar Ring */
+        .avatar-glow {
+            box-shadow: 0 0 38px rgba(250, 204, 21, 0.25), 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Primary CTA Button with Vibrant Blue Gradient & Glow */
+        .cta-telegram {
+            background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%);
+            box-shadow: 0 0 32px rgba(56, 189, 248, 0.45);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+        }
+
+        .cta-telegram:hover {
+            transform: translateY(-2px) scale(1.025);
+            box-shadow: 0 0 42px rgba(56, 189, 248, 0.65);
+            filter: brightness(1.06);
+        }
+
+        .cta-telegram:active {
+            transform: translateY(0) scale(0.98);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-6">
+
+    <!-- Centered Main Card -->
+    <main class="trading-card w-full max-w-[440px] px-6 py-10 sm:px-9 sm:py-12 text-center relative overflow-hidden">
+        
+        <!-- Top Circular Logo / Avatar -->
+        <div class="mx-auto mb-7 w-[165px] h-[165px] rounded-full bg-white flex items-center justify-center overflow-hidden avatar-glow border-2 border-yellow-400/60 p-2 relative">
+            <!-- Custom SVG Illustration: Charging Red Bull over Stylized Financial Tower -->
+            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Charging Bull Market Emblem">
+                <defs>
+                    <linearGradient id="bullGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#e11d48"/>
+                        <stop offset="60%" stop-color="#be123c"/>
+                        <stop offset="100%" stop-color="#881337"/>
+                    </linearGradient>
+                    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#e0f2fe"/>
+                        <stop offset="100%" stop-color="#ffffff"/>
+                    </linearGradient>
+                    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#cbd5e1"/>
+                        <stop offset="50%" stop-color="#f1f5f9"/>
+                        <stop offset="100%" stop-color="#94a3b8"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Clean light sky background -->
+                <circle cx="100" cy="100" r="98" fill="url(#skyGrad)"/>
+
+                <!-- Stylized Financial Skyscraper & Curved Market Tower (BSE-inspired) -->
+                <g opacity="0.95">
+                    <!-- Left Tower -->
+                    <path d="M22 195 L32 95 L58 88 L68 195 Z" fill="url(#towerGrad)" stroke="#64748b" stroke-width="1"/>
+                    <path d="M35 108 L55 103 M34 120 L56 115 M33 132 L58 127 M32 144 L60 139 M30 156 L62 151 M29 168 L64 163" stroke="#64748b" stroke-width="1.5"/>
+                    <!-- Curved Foreground Building -->
+                    <path d="M55 198 C65 140, 145 140, 165 198 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+                    <path d="M62 182 C75 152, 138 152, 158 182" fill="none" stroke="#991b1b" stroke-width="2" opacity="0.7"/>
+                    <path d="M68 192 C80 165, 132 165, 152 192" fill="none" stroke="#475569" stroke-width="1.8" opacity="0.6"/>
+                    <path d="M76 170 C90 148, 125 148, 142 170" fill="none" stroke="#334155" stroke-width="1.5" opacity="0.5"/>
+                </g>
+
+                <!-- Bold Charging Red Bull Silhouette -->
+                <g transform="translate(8, 2) scale(0.95)">
+                    <!-- Tail -->
+                    <path d="M158 78 C178 65, 185 95, 168 106 C176 96, 173 79, 156 85 Z" fill="#1e293b"/>
+                    <!-- Main Muscular Body -->
+                    <path d="M44 74 C52 54, 72 44, 96 46 C118 48, 142 60, 158 76 C164 82, 165 92, 160 100 L165 126 L151 128 L143 102 C136 105, 128 105, 120 101 L126 122 L113 125 L103 99 C94 102, 84 101, 75 98 L68 122 L54 119 L58 96 C50 93, 44 85, 44 74 Z" 
+                          fill="url(#bullGrad)" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round"/>
+                    <!-- Bold Dark Muscle Shadows -->
+                    <path d="M64 62 C78 55, 96 56, 108 66 C92 66, 78 68, 66 78 C58 72, 58 66, 64 62 Z" fill="#1e293b" opacity="0.88"/>
+                    <path d="M126 68 C138 72, 148 82, 152 94 C142 94, 132 88, 126 76 Z" fill="#1e293b" opacity="0.85"/>
+                    <!-- Head & Horns -->
+                    <path d="M48 72 L30 68 C22 66, 18 76, 26 83 C32 88, 42 90, 52 84 Z" fill="#881337" stroke="#1e293b" stroke-width="2"/>
+                    <!-- Sharp Curved Horns -->
+                    <path d="M36 69 C28 54, 16 54, 12 60 C20 60, 26 63, 30 72 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+                    <path d="M44 65 C42 48, 34 42, 26 46 C34 48, 38 54, 40 66 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+                    <!-- Charging Front Hoof Accent -->
+                    <path d="M54 119 L49 128 L61 129 L68 122 Z" fill="#1e293b"/>
+                    <path d="M113 125 L108 134 L120 135 L126 122 Z" fill="#1e293b"/>
+                    <path d="M151 128 L148 137 L160 137 L165 126 Z" fill="#1e293b"/>
+                    <!-- Eye -->
+                    <circle cx="38" cy="76" r="2" fill="#facc15"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Main Title -->
+        <h1 class="font-montserrat font-black text-[#facc15] text-[24px] sm:text-[26px] tracking-[0.06em] uppercase leading-tight mb-3">
+            GAUTAM KUMAR JHA
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="font-poppins font-bold text-white text-[15px] sm:text-[16px] tracking-wide uppercase mb-2.5 flex items-center justify-center gap-1.5">
+            <span>🔥</span>
+            <span>DAILY MARKET UPDATES</span>
+            <span>🔥</span>
+        </p>
+
+        <!-- Markets Line -->
+        <p class="font-poppins font-medium text-[#cbd5e1] text-[13px] sm:text-[14px] tracking-[0.08em] mb-8">
+            NIFTY 50 • BANKNIFTY • SENSEX • OPTIONS
+        </p>
+
+        <!-- Primary Call-To-Action Button -->
+        <div class="mb-7">
+            <a href="https://t.me/+RTb94Tjxdpg2Mjc1" target="_blank" rel="noopener noreferrer"
+               class="cta-telegram w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full text-white font-bold text-[16px] sm:text-[17px] tracking-wide">
+                <span class="text-lg">🚀</span>
+                <span>Join Free Telegram Channel</span>
+            </a>
+        </div>
+
+        <!-- Trust Badge Pill -->
+        <div class="mb-8 flex justify-center">
+            <div class="inline-flex items-center gap-2 bg-[#f8fafc] text-[#dc2626] font-bold text-[13px] sm:text-[14px] px-5 py-2.5 rounded-full shadow-md">
+                <span>🌐</span>
+                <span>Trusted Stock Market Channel</span>
+            </div>
+        </div>
+
+        <!-- Feature Checklist -->
+        <div class="space-y-3 text-white font-medium text-[14px] sm:text-[15px] mb-8">
+            <div class="flex items-center justify-center gap-2">
+                <span class="text-white font-bold">✔</span>
+                <span>Proper Stop Loss &amp; Targets</span>
+            </div>
+            <div class="flex items-center justify-center gap-2">
+                <span class="text-white font-bold">✔</span>
+                <span>Daily Market Updates Free</span>
+            </div>
+            <div class="flex items-center justify-center gap-2">
+                <span class="text-white font-bold">✔</span>
+                <span>Nifty &amp; BankNifty Views for Study Purpose Only</span>
+            </div>
+        </div>
+
+        <!-- Footer Disclaimer -->
+        <p class="text-[#9ca3af] text-[11px] sm:text-[12px] font-normal flex items-center justify-center gap-1.5 leading-snug">
+            <span>⚠️</span>
+            <span>Market Investments are subject to Market risks</span>
+        </p>
+
+    </main>
+
+</body>
+</html>
